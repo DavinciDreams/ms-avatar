@@ -1,0 +1,31 @@
+{
+  "output": "public/generated/ops_jaw_wiggle.glb",
+  "tankOutput": "/tank/3d/assets/animation-rigs/procedural/ops-jaw-wiggle.glb",
+  "shapeKey": "jaw_wiggle",
+  "movedVertices": 96173,
+  "maxWeight": 0.9471454395369229,
+  "params": {
+    "source": "public/assets/opsaligned.glb",
+    "destinationMesh": "geometry_0",
+    "output": "public/generated/ops_jaw_wiggle.glb",
+    "tankOutput": "/tank/3d/assets/animation-rigs/procedural/ops-jaw-wiggle.glb",
+    "shapeKey": "jaw_wiggle",
+    "lowerStartZ": 0.42,
+    "lowerEndZ": 0.86,
+    "centerX": 0.0,
+    "halfWidthX": 0.23,
+    "frontY": 0.02,
+    "frontFalloff": 0.42,
+    "downAmount": 0.075,
+    "forwardAmount": 0.035,
+    "openFrames": [
+      1,
+      10,
+      19,
+      28,
+      37,
+      46
+    ],
+    "fps": 24
+  }
+}

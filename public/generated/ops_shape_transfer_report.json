@@ -1,0 +1,35 @@
+{
+  "source": "Face",
+  "destination": "ops_generated_geometry_0",
+  "transferred": [
+    {
+      "dest": "aa",
+      "source": "Fcl_MTH_A"
+    },
+    {
+      "dest": "ih",
+      "source": "Fcl_MTH_I"
+    },
+    {
+      "dest": "ou",
+      "source": "Fcl_MTH_U"
+    },
+    {
+      "dest": "ee",
+      "source": "Fcl_MTH_E"
+    },
+    {
+      "dest": "oh",
+      "source": "Fcl_MTH_O"
+    }
+  ],
+  "destination_vertices": 220600,
+  "destination_shape_keys": [
+    "Basis",
+    "aa",
+    "ih",
+    "ou",
+    "ee",
+    "oh"
+  ]
+}

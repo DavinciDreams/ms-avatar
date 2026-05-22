@@ -1,0 +1,173 @@
+{
+  "vrm": "public/assets/ops.vrm",
+  "generated_face": "public/assets/ops_generated_face.glb",
+  "head_bone_found": false,
+  "vrm_meshes": [
+    {
+      "name": "Body",
+      "vertices": 8244,
+      "polygons": 13743,
+      "shape_keys": [],
+      "materials": [
+        "N00_000_00_Body_00_SKIN (Instance)",
+        "N00_008_01_Shoes_01_CLOTH_01 (Instance)",
+        "N00_000_00_HairBack_00_HAIR (Instance)",
+        "N00_002_03_Tops_01_CLOTH_01 (Instance)",
+        "N00_010_01_Onepiece_00_CLOTH (Instance)",
+        "N00_002_03_Tops_01_CLOTH_02 (Instance)",
+        "N00_002_03_Tops_01_CLOTH_03 (Instance)",
+        "N00_008_01_Shoes_01_CLOTH_02 (Instance)"
+      ]
+    },
+    {
+      "name": "Face",
+      "vertices": 4365,
+      "polygons": 7578,
+      "shape_keys": [
+        "Basis",
+        "Fcl_ALL_Neutral",
+        "Fcl_ALL_Angry",
+        "Fcl_ALL_Fun",
+        "Fcl_ALL_Joy",
+        "Fcl_ALL_Sorrow",
+        "Fcl_ALL_Surprised",
+        "Fcl_BRW_Angry",
+        "Fcl_BRW_Fun",
+        "Fcl_BRW_Joy",
+        "Fcl_BRW_Sorrow",
+        "Fcl_BRW_Surprised",
+        "Fcl_EYE_Natural",
+        "Fcl_EYE_Angry",
+        "Fcl_EYE_Close",
+        "Fcl_EYE_Close_R",
+        "Fcl_EYE_Close_L",
+        "Fcl_EYE_Fun",
+        "Fcl_EYE_Joy",
+        "Fcl_EYE_Joy_R",
+        "Fcl_EYE_Joy_L",
+        "Fcl_EYE_Sorrow",
+        "Fcl_EYE_Surprised",
+        "Fcl_EYE_Spread",
+        "Fcl_EYE_Iris_Hide",
+        "Fcl_EYE_Highlight_Hide",
+        "Fcl_MTH_Close",
+        "Fcl_MTH_Up",
+        "Fcl_MTH_Down",
+        "Fcl_MTH_Angry",
+        "Fcl_MTH_Small",
+        "Fcl_MTH_Large",
+        "Fcl_MTH_Neutral",
+        "Fcl_MTH_Fun",
+        "Fcl_MTH_Joy",
+        "Fcl_MTH_Sorrow",
+        "Fcl_MTH_Surprised",
+        "Fcl_MTH_SkinFung",
+        "Fcl_MTH_SkinFung_R",
+        "Fcl_MTH_SkinFung_L",
+        "Fcl_MTH_A",
+        "Fcl_MTH_I",
+        "Fcl_MTH_U",
+        "Fcl_MTH_E",
+        "Fcl_MTH_O",
+        "Fcl_HA_Hide",
+        "Fcl_HA_Fung1",
+        "Fcl_HA_Fung1_Low",
+        "Fcl_HA_Fung1_Up",
+        "Fcl_HA_Fung2",
+        "Fcl_HA_Fung2_Low",
+        "Fcl_HA_Fung2_Up",
+        "Fcl_HA_Fung3",
+        "Fcl_HA_Fung3_Up",
+        "Fcl_HA_Fung3_Low",
+        "Fcl_HA_Short",
+        "Fcl_HA_Short_Up",
+        "Fcl_HA_Short_Low"
+      ],
+      "materials": [
+        "N00_000_00_FaceMouth_00_FACE (Instance)",
+        "N00_000_00_EyeIris_00_EYE (Instance)",
+        "N00_000_00_EyeHighlight_00_EYE (Instance)",
+        "N00_000_00_Face_00_SKIN (Instance)",
+        "N00_000_00_EyeWhite_00_EYE (Instance)",
+        "N00_000_00_FaceBrow_00_FACE (Instance)",
+        "N00_000_00_FaceEyelash_00_FACE (Instance)",
+        "N00_000_00_FaceEyeline_00_FACE (Instance)"
+      ]
+    },
+    {
+      "name": "Hair",
+      "vertices": 8003,
+      "polygons": 9722,
+      "shape_keys": [],
+      "materials": [
+        "N00_000_Hair_00_HAIR (Instance)"
+      ]
+    },
+    {
+      "name": "Icosphere",
+      "vertices": 42,
+      "polygons": 80,
+      "shape_keys": [],
+      "materials": []
+    }
+  ],
+  "generated_meshes": [
+    {
+      "name": "ops_generated_geometry_0",
+      "vertices": 220600,
+      "polygons": 289481,
+      "shape_keys": [],
+      "materials": [
+        "Material_0"
+      ]
+    }
+  ],
+  "vrm_face_bbox": [
+    [
+      -0.10882429778575897,
+      -0.08954855799674988,
+      1.364951729774475
+    ],
+    [
+      0.10882418602705002,
+      0.05557263642549515,
+      1.5983716249465942
+    ],
+    [
+      0.2176484763622284,
+      0.14512118697166443,
+      0.23341989517211914
+    ],
+    [
+      -5.587935447692871e-08,
+      -0.016987960785627365,
+      1.4816616773605347
+    ]
+  ],
+  "generated_bbox_aligned": [
+    [
+      -0.18457116186618805,
+      -0.12298741936683655,
+      -0.4503219425678253
+    ],
+    [
+      0.18586747348308563,
+      0.17351889610290527,
+      0.4385702610015869
+    ],
+    [
+      0.3704386353492737,
+      0.2965063154697418,
+      0.8888921737670898
+    ],
+    [
+      0.0006481558084487915,
+      0.025265738368034363,
+      -0.005875840783119202
+    ]
+  ],
+  "retarget_notes": [
+    "Generated mesh has no shape keys, so VRM expression targeting requires creating shape keys or binding it as a rigid/weighted face patch.",
+    "ops.vrm has a Face mesh with VRM expression presets; use it as source for aa/ih/ou/ee/oh/blink reference shapes."
+  ]
+}

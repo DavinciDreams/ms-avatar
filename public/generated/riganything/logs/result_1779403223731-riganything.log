@@ -1,0 +1,182 @@
+--- Step 1: simplify ---
+Mesh exported to /tank/3d/tools/RigAnything/outputs/result_1779403223731/result_1779403223731_simplified.glb
+Blender 4.0.2
+
+Blender quit
+--- Step 2: inference ---
+Using device cuda:0
+{'inference': True, 'inference_out_dir': '/tank/3d/tools/RigAnything/outputs/result_1779403223731', 'model': {'class_name': 'model.ar_rig_diffusion.RigARDiffusion', 'diffusion': {'d': 3, 'grad_checkpointing': False, 'num_sampling_steps': '300', 'w': 1024}, 'joints_tokenizer': {'in_channels': 3, 'middle_channels': 512, 'n_joints': 64}, 'pc_tokenizer': {'in_channels': 6, 'middle_channels': 512, 'n_points': 1024}, 'transformer': {'d': 1024, 'd_head': 16, 'n_layer': 12}}, 'training': {'amp_dtype': 'bf16', 'batch_size_per_gpu': 12, 'beta1': 0.9, 'beta2': 0.95, 'checkpoint_dir': 'ckpt/ckpt.pt', 'checkpoint_dir_s3': 'None', 'grad_accum_steps': 1, 'grad_checkpoint_every': 1, 'l2_warmup_steps': 500, 'lpips_loss_weight': 0.0, 'lr': 0.0001, 'max_fwdbwd_passes': 100000, 'num_epochs': 100000, 'perceptual_loss_weight': 0.5, 'pointsdist_loss_weight': 0.0, 'reset_lr': False, 'reset_training_state': True, 'reset_weight_decay': False, 'resume_ckpt': 'ckpt/ckpt.pt', 'use_amp': True, 'use_tf32': True, 'wandb_exp_name': 'None', 'warmup': 500, 'warmup_pointsdist': False, 'weight_decay': 0.05}}
+{'batch_size_per_fwdbwd_pass': 12, 'batch_size_per_param_update': 12, 'num_fwdbwd_passes_per_epoch': 1, 'num_param_updates_per_epoch': 1, 'num_fwdbwd_passes': 100000, 'num_param_updates': 100000, 'num_epochs': 100000}
+Decay params (76): ['start_token', 'pc_tokenizer.0.weight', 
+'pc_tokenizer.2.weight', 'joint_tokenizer.0.weight', 'joint_tokenizer.2.weight',
+'joint_mlp.0.weight', 'joint_mlp.2.weight', 'joint_fuse_mlp.0.weight', 
+'joint_fuse_mlp.2.weight', 'skinning_mlp.0.weight', 'skinning_mlp.2.weight', 
+'parents_decoder.1.weight', 'parents_decoder.3.weight', 
+'transformer.0.attn.to_qkv.weight', 'transformer.0.attn.fc.weight', 
+'transformer.0.mlp.mlp.0.weight', 'transformer.0.mlp.mlp.2.weight', 
+'transformer.1.attn.to_qkv.weight', 'transformer.1.attn.fc.weight', 
+'transformer.1.mlp.mlp.0.weight', 'transformer.1.mlp.mlp.2.weight', 
+'transformer.2.attn.to_qkv.weight', 'transformer.2.attn.fc.weight', 
+'transformer.2.mlp.mlp.0.weight', 'transformer.2.mlp.mlp.2.weight', 
+'transformer.3.attn.to_qkv.weight', 'transformer.3.attn.fc.weight', 
+'transformer.3.mlp.mlp.0.weight', 'transformer.3.mlp.mlp.2.weight', 
+'transformer.4.attn.to_qkv.weight', 'transformer.4.attn.fc.weight', 
+'transformer.4.mlp.mlp.0.weight', 'transformer.4.mlp.mlp.2.weight', 
+'transformer.5.attn.to_qkv.weight', 'transformer.5.attn.fc.weight', 
+'transformer.5.mlp.mlp.0.weight', 'transformer.5.mlp.mlp.2.weight', 
+'transformer.6.attn.to_qkv.weight', 'transformer.6.attn.fc.weight', 
+'transformer.6.mlp.mlp.0.weight', 'transformer.6.mlp.mlp.2.weight', 
+'transformer.7.attn.to_qkv.weight', 'transformer.7.attn.fc.weight', 
+'transformer.7.mlp.mlp.0.weight', 'transformer.7.mlp.mlp.2.weight', 
+'transformer.8.attn.to_qkv.weight', 'transformer.8.attn.fc.weight', 
+'transformer.8.mlp.mlp.0.weight', 'transformer.8.mlp.mlp.2.weight', 
+'transformer.9.attn.to_qkv.weight', 'transformer.9.attn.fc.weight', 
+'transformer.9.mlp.mlp.0.weight', 'transformer.9.mlp.mlp.2.weight', 
+'transformer.10.attn.to_qkv.weight', 'transformer.10.attn.fc.weight', 
+'transformer.10.mlp.mlp.0.weight', 'transformer.10.mlp.mlp.2.weight', 
+'transformer.11.attn.to_qkv.weight', 'transformer.11.attn.fc.weight', 
+'transformer.11.mlp.mlp.0.weight', 'transformer.11.mlp.mlp.2.weight', 
+'diffloss.net.time_embed.mlp.0.weight', 'diffloss.net.time_embed.mlp.2.weight', 
+'diffloss.net.cond_embed.weight', 'diffloss.net.input_proj.weight', 
+'diffloss.net.res_blocks.0.mlp.0.weight', 
+'diffloss.net.res_blocks.0.mlp.2.weight', 
+'diffloss.net.res_blocks.0.adaLN_modulation.1.weight', 
+'diffloss.net.res_blocks.1.mlp.0.weight', 
+'diffloss.net.res_blocks.1.mlp.2.weight', 
+'diffloss.net.res_blocks.1.adaLN_modulation.1.weight', 
+'diffloss.net.res_blocks.2.mlp.0.weight', 
+'diffloss.net.res_blocks.2.mlp.2.weight', 
+'diffloss.net.res_blocks.2.adaLN_modulation.1.weight', 
+'diffloss.net.final_layer.linear.weight', 
+'diffloss.net.final_layer.adaLN_modulation.1.weight']
+No Decay params (47): ['parents_decoder.0.weight', 
+'transformer_input_layernorm.weight', 'transformer.0.norm1.weight', 
+'transformer.0.norm2.weight', 'transformer.1.norm1.weight', 
+'transformer.1.norm2.weight', 'transformer.2.norm1.weight', 
+'transformer.2.norm2.weight', 'transformer.3.norm1.weight', 
+'transformer.3.norm2.weight', 'transformer.4.norm1.weight', 
+'transformer.4.norm2.weight', 'transformer.5.norm1.weight', 
+'transformer.5.norm2.weight', 'transformer.6.norm1.weight', 
+'transformer.6.norm2.weight', 'transformer.7.norm1.weight', 
+'transformer.7.norm2.weight', 'transformer.8.norm1.weight', 
+'transformer.8.norm2.weight', 'transformer.9.norm1.weight', 
+'transformer.9.norm2.weight', 'transformer.10.norm1.weight', 
+'transformer.10.norm2.weight', 'transformer.11.norm1.weight', 
+'transformer.11.norm2.weight', 'diffloss.net.time_embed.mlp.0.bias', 
+'diffloss.net.time_embed.mlp.2.bias', 'diffloss.net.cond_embed.bias', 
+'diffloss.net.input_proj.bias', 'diffloss.net.res_blocks.0.in_ln.weight', 
+'diffloss.net.res_blocks.0.in_ln.bias', 'diffloss.net.res_blocks.0.mlp.0.bias', 
+'diffloss.net.res_blocks.0.mlp.2.bias', 
+'diffloss.net.res_blocks.0.adaLN_modulation.1.bias', 
+'diffloss.net.res_blocks.1.in_ln.weight', 
+'diffloss.net.res_blocks.1.in_ln.bias', 'diffloss.net.res_blocks.1.mlp.0.bias', 
+'diffloss.net.res_blocks.1.mlp.2.bias', 
+'diffloss.net.res_blocks.1.adaLN_modulation.1.bias', 
+'diffloss.net.res_blocks.2.in_ln.weight', 
+'diffloss.net.res_blocks.2.in_ln.bias', 'diffloss.net.res_blocks.2.mlp.0.bias', 
+'diffloss.net.res_blocks.2.mlp.2.bias', 
+'diffloss.net.res_blocks.2.adaLN_modulation.1.bias', 
+'diffloss.net.final_layer.linear.bias', 
+'diffloss.net.final_layer.adaLN_modulation.1.bias']
+{'num_optim_params': 195369478, 'num_all_params': 195369478, 'optim_param_names': ['start_token', 'pc_tokenizer.0.weight', 'pc_tokenizer.2.weight', 'joint_tokenizer.0.weight', 'joint_tokenizer.2.weight', 'joint_mlp.0.weight', 'joint_mlp.2.weight', 'joint_fuse_mlp.0.weight', 'joint_fuse_mlp.2.weight', 'skinning_mlp.0.weight', 'skinning_mlp.2.weight', 'parents_decoder.0.weight', 'parents_decoder.1.weight', 'parents_decoder.3.weight', 'transformer_input_layernorm.weight', 'transformer.0.norm1.weight', 'transformer.0.attn.to_qkv.weight', 'transformer.0.attn.fc.weight', 'transformer.0.norm2.weight', 'transformer.0.mlp.mlp.0.weight', 'transformer.0.mlp.mlp.2.weight', 'transformer.1.norm1.weight', 'transformer.1.attn.to_qkv.weight', 'transformer.1.attn.fc.weight', 'transformer.1.norm2.weight', 'transformer.1.mlp.mlp.0.weight', 'transformer.1.mlp.mlp.2.weight', 'transformer.2.norm1.weight', 'transformer.2.attn.to_qkv.weight', 'transformer.2.attn.fc.weight', 'transformer.2.norm2.weight', 'transformer.2.mlp.mlp.0.weight', 'transformer.2.mlp.mlp.2.weight', 'transformer.3.norm1.weight', 'transformer.3.attn.to_qkv.weight', 'transformer.3.attn.fc.weight', 'transformer.3.norm2.weight', 'transformer.3.mlp.mlp.0.weight', 'transformer.3.mlp.mlp.2.weight', 'transformer.4.norm1.weight', 'transformer.4.attn.to_qkv.weight', 'transformer.4.attn.fc.weight', 'transformer.4.norm2.weight', 'transformer.4.mlp.mlp.0.weight', 'transformer.4.mlp.mlp.2.weight', 'transformer.5.norm1.weight', 'transformer.5.attn.to_qkv.weight', 'transformer.5.attn.fc.weight', 'transformer.5.norm2.weight', 'transformer.5.mlp.mlp.0.weight', 'transformer.5.mlp.mlp.2.weight', 'transformer.6.norm1.weight', 'transformer.6.attn.to_qkv.weight', 'transformer.6.attn.fc.weight', 'transformer.6.norm2.weight', 'transformer.6.mlp.mlp.0.weight', 'transformer.6.mlp.mlp.2.weight', 'transformer.7.norm1.weight', 'transformer.7.attn.to_qkv.weight', 'transformer.7.attn.fc.weight', 'transformer.7.norm2.weight', 'transformer.7.mlp.mlp.0.weight', 'transformer.7.mlp.mlp.2.weight', 'transformer.8.norm1.weight', 'transformer.8.attn.to_qkv.weight', 'transformer.8.attn.fc.weight', 'transformer.8.norm2.weight', 'transformer.8.mlp.mlp.0.weight', 'transformer.8.mlp.mlp.2.weight', 'transformer.9.norm1.weight', 'transformer.9.attn.to_qkv.weight', 'transformer.9.attn.fc.weight', 'transformer.9.norm2.weight', 'transformer.9.mlp.mlp.0.weight', 'transformer.9.mlp.mlp.2.weight', 'transformer.10.norm1.weight', 'transformer.10.attn.to_qkv.weight', 'transformer.10.attn.fc.weight', 'transformer.10.norm2.weight', 'transformer.10.mlp.mlp.0.weight', 'transformer.10.mlp.mlp.2.weight', 'transformer.11.norm1.weight', 'transformer.11.attn.to_qkv.weight', 'transformer.11.attn.fc.weight', 'transformer.11.norm2.weight', 'transformer.11.mlp.mlp.0.weight', 'transformer.11.mlp.mlp.2.weight', 'diffloss.net.time_embed.mlp.0.weight', 'diffloss.net.time_embed.mlp.0.bias', 'diffloss.net.time_embed.mlp.2.weight', 'diffloss.net.time_embed.mlp.2.bias', 'diffloss.net.cond_embed.weight', 'diffloss.net.cond_embed.bias', 'diffloss.net.input_proj.weight', 'diffloss.net.input_proj.bias', 'diffloss.net.res_blocks.0.in_ln.weight', 'diffloss.net.res_blocks.0.in_ln.bias', 'diffloss.net.res_blocks.0.mlp.0.weight', 'diffloss.net.res_blocks.0.mlp.0.bias', 'diffloss.net.res_blocks.0.mlp.2.weight', 'diffloss.net.res_blocks.0.mlp.2.bias', 'diffloss.net.res_blocks.0.adaLN_modulation.1.weight', 'diffloss.net.res_blocks.0.adaLN_modulation.1.bias', 'diffloss.net.res_blocks.1.in_ln.weight', 'diffloss.net.res_blocks.1.in_ln.bias', 'diffloss.net.res_blocks.1.mlp.0.weight', 'diffloss.net.res_blocks.1.mlp.0.bias', 'diffloss.net.res_blocks.1.mlp.2.weight', 'diffloss.net.res_blocks.1.mlp.2.bias', 'diffloss.net.res_blocks.1.adaLN_modulation.1.weight', 'diffloss.net.res_blocks.1.adaLN_modulation.1.bias', 'diffloss.net.res_blocks.2.in_ln.weight', 'diffloss.net.res_blocks.2.in_ln.bias', 'diffloss.net.res_blocks.2.mlp.0.weight', 'diffloss.net.res_blocks.2.mlp.0.bias', 'diffloss.net.res_blocks.2.mlp.2.weight', 'diffloss.net.res_blocks.2.mlp.2.bias', 'diffloss.net.res_blocks.2.adaLN_modulation.1.weight', 'diffloss.net.res_blocks.2.adaLN_modulation.1.bias', 'diffloss.net.final_layer.linear.weight', 'diffloss.net.final_layer.linear.bias', 'diffloss.net.final_layer.adaLN_modulation.1.weight', 'diffloss.net.final_layer.adaLN_modulation.1.bias'], 'freeze_param_names': []}
+Loaded model from /tank/3d/tools/RigAnything/ckpt/riganything_ckpt.pt, the 
+status is <All keys matched successfully>
+checkpoint['optimizer']['param_groups'][0]['lr'] = 0.0
+optimizer.param_groups[0]['lr'] = 0.0
+Loaded optimizer from /tank/3d/tools/RigAnything/ckpt/riganything_ckpt.pt
+Loaded learning rate scheduler from 
+/tank/3d/tools/RigAnything/ckpt/riganything_ckpt.pt
+/tank/3d/tools/RigAnything/inference.py:264: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=enable_grad_scaler)
+Grad scaler enabled: False
+Running inference; save results to: /tank/3d/tools/RigAnything/outputs/result_1779403223731
+[VRAM] after model load (allocated): 2.30 GiB
+0it [00:00, ?it/s]Data are loaded, start creating Blender stuff
+glTF import finished in 0.32s
+Total transformer time: 0.17s
+Total diff time: 1.11s
+Time elapsed: 1.72s
+
+  0%|          | 0/54 [00:00<?, ?it/s][A
+  2%|▏         | 1/54 [00:01<01:29,  1.68s/it][A
+  4%|▎         | 2/54 [00:05<02:21,  2.72s/it][A
+  6%|▌         | 3/54 [00:05<01:21,  1.59s/it][A
+  7%|▋         | 4/54 [00:05<00:52,  1.05s/it][A
+  9%|▉         | 5/54 [00:05<00:37,  1.32it/s][A
+ 11%|█         | 6/54 [00:06<00:27,  1.74it/s][A
+ 13%|█▎        | 7/54 [00:06<00:22,  2.13it/s][A
+ 15%|█▍        | 8/54 [00:06<00:18,  2.55it/s][A
+ 17%|█▋        | 9/54 [00:06<00:15,  2.85it/s][A
+ 19%|█▊        | 10/54 [00:07<00:13,  3.21it/s][A
+ 20%|██        | 11/54 [00:07<00:12,  3.55it/s][A
+ 22%|██▏       | 12/54 [00:07<00:11,  3.82it/s][A
+ 24%|██▍       | 13/54 [00:07<00:10,  3.87it/s][A
+ 26%|██▌       | 14/54 [00:07<00:09,  4.04it/s][A
+ 28%|██▊       | 15/54 [00:08<00:09,  3.99it/s][A
+ 30%|██▉       | 16/54 [00:08<00:09,  4.16it/s][A
+ 31%|███▏      | 17/54 [00:08<00:09,  4.08it/s][A
+ 33%|███▎      | 18/54 [00:08<00:08,  4.19it/s][A
+ 35%|███▌      | 19/54 [00:09<00:08,  4.10it/s][A
+ 37%|███▋      | 20/54 [00:09<00:08,  4.22it/s][A
+ 39%|███▉      | 21/54 [00:09<00:07,  4.39it/s][A
+ 41%|████      | 22/54 [00:09<00:06,  4.62it/s][A
+ 43%|████▎     | 23/54 [00:09<00:06,  4.56it/s][A
+ 44%|████▍     | 24/54 [00:10<00:06,  4.62it/s][A
+ 46%|████▋     | 25/54 [00:10<00:06,  4.50it/s][A
+ 48%|████▊     | 26/54 [00:10<00:06,  4.55it/s][A
+ 50%|█████     | 27/54 [00:10<00:06,  4.50it/s][A
+ 52%|█████▏    | 28/54 [00:11<00:05,  4.55it/s][A
+ 54%|█████▎    | 29/54 [00:11<00:05,  4.48it/s][A
+ 56%|█████▌    | 30/54 [00:11<00:05,  4.51it/s][A
+ 57%|█████▋    | 31/54 [00:11<00:05,  4.54it/s][A
+ 59%|█████▉    | 32/54 [00:11<00:04,  4.70it/s][A
+ 61%|██████    | 33/54 [00:12<00:04,  4.85it/s][A
+ 63%|██████▎   | 34/54 [00:12<00:04,  4.97it/s][A
+ 65%|██████▍   | 35/54 [00:12<00:03,  5.05it/s][A
+ 67%|██████▋   | 36/54 [00:12<00:03,  5.15it/s][A
+ 69%|██████▊   | 37/54 [00:12<00:03,  5.20it/s][A
+ 70%|███████   | 38/54 [00:13<00:03,  5.24it/s][A
+ 72%|███████▏  | 39/54 [00:13<00:02,  5.25it/s][A
+ 74%|███████▍  | 40/54 [00:13<00:02,  5.31it/s][A
+ 76%|███████▌  | 41/54 [00:13<00:02,  5.33it/s][A
+ 78%|███████▊  | 42/54 [00:13<00:02,  5.37it/s][A
+ 80%|███████▉  | 43/54 [00:13<00:02,  5.34it/s][A
+ 81%|████████▏ | 44/54 [00:14<00:01,  5.39it/s][A
+ 83%|████████▎ | 45/54 [00:14<00:01,  5.32it/s][A
+ 85%|████████▌ | 46/54 [00:14<00:01,  5.36it/s][A
+ 87%|████████▋ | 47/54 [00:14<00:01,  5.34it/s][A
+ 89%|████████▉ | 48/54 [00:14<00:01,  5.38it/s][A
+ 91%|█████████ | 49/54 [00:15<00:00,  5.30it/s][A
+ 93%|█████████▎| 50/54 [00:15<00:00,  5.34it/s][A
+ 94%|█████████▍| 51/54 [00:15<00:00,  5.33it/s][A
+ 96%|█████████▋| 52/54 [00:15<00:00,  5.37it/s][A
+ 98%|█████████▊| 53/54 [00:15<00:00,  5.36it/s][A
+100%|██████████| 54/54 [00:16<00:00,  5.61it/s][A100%|██████████| 54/54 [00:16<00:00,  3.37it/s]
+1it [00:34, 34.10s/it]1it [00:34, 34.10s/it]
+Blender 4.0.2
+[VRAM] peak allocated: 24.58 GiB
+[VRAM] peak reserved:  25.23 GiB
+[TIME] inference loop wall time: 34.44 s
+--- Step 3: visualize ---
+/usr/share/blender/scripts/addons/io_scene_gltf2/io/exp/gltf2_io_image_data.py:25: SyntaxWarning: invalid escape sequence '\.'
+  regex_dot = re.compile("\.")
+/usr/share/blender/scripts/addons/io_scene_gltf2/io/exp/gltf2_io_image_data.py:27: SyntaxWarning: invalid escape sequence '\]'
+  new_name = "".join([char for char in adjusted_name if char not in "!#$&'()*+,/:;<>?@[\]^`{|}~"])
+Loading RigAnything data in pred mode...
+Data are loaded, start creating Blender stuff
+glTF import finished in 0.31s
+=========> /tank/3d/tools/RigAnything/outputs/result_1779403223731/result_1779403223731_simplified_rig.glb
+23:59:21 | ERROR: Draco mesh compression is not available because library could not be found at /usr/bin/4.0/python/lib/python3.12/site-packages/libextern_draco.so
+23:59:22 | INFO: Starting glTF 2.0 export
+WARNING: Armature must be the parent of skinned mesh
+Armature is selected by its name, but may be false in case of instances
+23:59:22 | INFO: Extracting primitive: geometry_0
+23:59:23 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+23:59:24 | INFO: Primitives created: 1
+23:59:24 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+23:59:24 | INFO: Finished glTF 2.0 export in 2.0467827320098877 s
+
+Blender 4.0.2
+
+Blender quit
+Done. /tank/3d/tools/RigAnything/outputs/result_1779403223731/result_1779403223731_simplified_rig.glb

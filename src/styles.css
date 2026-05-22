@@ -1,0 +1,215 @@
+:root {
+  color-scheme: dark;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #0d1013;
+  color: #f2f5f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0d1013;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  min-height: 100vh;
+}
+
+.stage-panel {
+  min-height: 100vh;
+  background: #111417;
+}
+
+.control-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  border-left: 1px solid #27313a;
+  background: #161b20;
+}
+
+.brand-block h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+.brand-block p {
+  margin: 8px 0 0;
+  color: #aeb8c2;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.field-stack {
+  display: grid;
+  gap: 10px;
+}
+
+.file-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #33414d;
+  border-radius: 8px;
+  color: #dce5ec;
+  background: #20272e;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.file-field span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-field input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.transport {
+  display: flex;
+  gap: 10px;
+}
+
+.reference-frame {
+  display: grid;
+  place-items: center;
+  min-height: 168px;
+  padding: 12px;
+  border: 1px solid #33414d;
+  border-radius: 8px;
+  background: #20272e;
+}
+
+.reference-frame img {
+  display: block;
+  max-width: 100%;
+  max-height: 220px;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 38px;
+  color: #d8e1e8;
+  font-size: 14px;
+}
+
+.toggle-row input {
+  width: 18px;
+  height: 18px;
+  accent-color: #72c7bd;
+}
+
+.icon-button {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #394753;
+  border-radius: 8px;
+  color: #edf3f8;
+  background: #242d35;
+  cursor: pointer;
+}
+
+.icon-button.primary {
+  border-color: #61a3a8;
+  background: #1f5f66;
+}
+
+.icon-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.section-title {
+  padding-top: 4px;
+  color: #f0f4f7;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+.slider-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.slider-grid label {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: center;
+  gap: 10px;
+  color: #b8c4ce;
+  font-size: 13px;
+}
+
+.slider-grid input[type="range"] {
+  width: 100%;
+  accent-color: #72c7bd;
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.segmented button {
+  height: 36px;
+  border: 1px solid #394753;
+  border-radius: 8px;
+  color: #c9d5df;
+  background: #20272e;
+  cursor: pointer;
+}
+
+.segmented button.active {
+  color: #061012;
+  border-color: #86d8cf;
+  background: #86d8cf;
+}
+
+@media (max-width: 860px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .stage-panel {
+    min-height: 58vh;
+  }
+
+  .control-panel {
+    border-left: 0;
+    border-top: 1px solid #27313a;
+  }
+}
